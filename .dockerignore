@@ -1,0 +1,9 @@
+.git
+.gitignore
+/bin
+/pkg
+/tmp
+**/*.log
+*.env
+.vscode
+.idea
